@@ -23,6 +23,7 @@
   <img alt="10 liveries" src="https://img.shields.io/badge/liveries-10-F5F7FA?labelColor=08090D" />
   <img alt="glTF 2.0" src="https://img.shields.io/badge/format-glTF%202.0-00E5FF?labelColor=08090D" />
   <a href="#what-you-may-do"><img alt="AGPL-3.0-or-later with a credit rule" src="https://img.shields.io/badge/licence-AGPL--3.0%20%2B%20credit-FF2A3C?labelColor=08090D" /></a>
+  <a href="https://buymeacoffee.com/alpyalayg"><img alt="Buy me a coffee" src="https://img.shields.io/badge/buy%20me%20a%20coffee-alpyalayg-FFDD00?labelColor=08090D&logo=buymeacoffee&logoColor=white" /></a>
 </p>
 
 </div>
@@ -86,6 +87,10 @@ LC-GT3 by <a href="https://librecorsa.org">LibreCorsa</a>
 ```
 
 Is your project closed source, and you'd like to have the car in it? [Ask me](https://github.com/librecorsa/librecorsa/discussions).
+
+## Support my work
+
+This is free, and so is the game it comes from. If it saved you some work, you can [buy me a coffee](https://buymeacoffee.com/alpyalayg). You don't have to.
 
 ## Help
 
