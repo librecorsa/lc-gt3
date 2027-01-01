@@ -98,4 +98,6 @@ If something is wrong with the model, open an issue with a picture. If you paint
 
 The lettering on the liveries uses Chakra Petch, Geist and Orbitron, which come under the [SIL Open Font License](fonts/).
 
+From [LibreCorsa](https://librecorsa.org), created by [Velosoft Studios](https://velosoft.dev).
+
 © 2026 Alp Yalay
